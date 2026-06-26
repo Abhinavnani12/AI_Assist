@@ -1,0 +1,11 @@
+SECURE CUSTOMER DATA HANDLING TRAINING
+Audience: All employees | Completion: Annual
+
+Required controls
+Customer data must be classified before use and collected only for an approved business purpose. Restricted customer data must be encrypted with AES-256 at rest and TLS 1.2 or higher in transit. Access must follow least privilege, require multi-factor authentication, and be reviewed quarterly. Production customer data must not be copied into development or personal storage.
+
+Operational practice
+Use approved managed devices, the corporate password manager, and sanctioned collaboration tools. Do not send restricted data through personal email or public file-sharing services. Lock unattended devices and report suspected loss, phishing, or unauthorized access to the Security Operations Center within one hour.
+
+Incident response
+Do not delete evidence or contact affected customers directly. Record the time, system, and data involved; disconnect a compromised device from the network when safe; and follow Security Operations instructions. The Privacy Office determines regulatory notification obligations.

@@ -1,0 +1,11 @@
+DATA PRIVACY AND RETENTION COMPLIANCE STANDARD
+Owner: Privacy and Compliance | Version: 4.2
+
+Privacy requirements
+Personal data may be processed only for a documented lawful purpose and must be limited to what is necessary. A privacy impact assessment is required before launching high-risk processing or introducing a new category of sensitive data. Individuals may request access, correction, or deletion through the Privacy Office. Vendors processing personal data require a signed data-processing agreement and a security review.
+
+Retention schedule
+Customer account records are retained for seven years after account closure. Support recordings are retained for 180 days. Job-applicant records are retained for two years after the hiring decision. Security audit logs are retained for 400 days. When a legal hold applies, normal deletion pauses until Legal releases the hold.
+
+Deletion and evidence
+At the end of the retention period, records must be securely deleted from active systems and included in the next scheduled backup expiration. Data owners review retention rules annually. Deletion jobs produce immutable evidence containing the record category, date range, execution time, and outcome.

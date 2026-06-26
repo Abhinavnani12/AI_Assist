@@ -1,0 +1,32 @@
+{
+  "name": "enterprise-knowledge-assistant-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Enterprise Knowledge Assistant RAG System",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "seed": "node src/seed.js",
+    "verify": "node src/verify_backend.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.10.0",
+    "@google/generative-ai": "^0.21.0",
+    "@langchain/google-genai": "^2.2.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.7.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.14.4",
+    "openai": "^4.52.0",
+    "pdf-parse": "^1.1.1",
+    "uuid": "^14.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "private": true
+}

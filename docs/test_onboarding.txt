@@ -1,0 +1,15 @@
+# Employee Onboarding SOP
+
+Welcome to the company! This SOP outlines the required onboarding steps for new hires.
+
+Step 1: IT Asset Provisioning (Day 1)
+IT Operations will issue the work laptop and hardware accessories. The new hire must log in and set up their single sign-on (SSO) account, enroll in Multi-Factor Authentication (MFA), and verify access to corporate communication channels (Slack, Email).
+
+Step 2: HR Enrollment (Day 1 - Day 3)
+Complete all HR forms, submit identity verification documents, select health insurance benefits, and set up payroll direct deposit instructions in the HR portal.
+
+Step 3: Security & Compliance Training (Week 1)
+All new hires must complete the Security Awareness Training and Code of Conduct compliance modules within their first 5 business days. A minimum score of 80% is required on the final compliance quiz.
+
+Step 4: Role-specific Bootcamps (Week 1 - Week 2)
+Coordinate with your manager to attend team introduction sessions, review architectural wikis, set up local developer workspaces, and complete introductory shadowing sessions.

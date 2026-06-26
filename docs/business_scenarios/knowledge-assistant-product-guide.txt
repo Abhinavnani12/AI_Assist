@@ -1,0 +1,11 @@
+ENTERPRISE KNOWLEDGE ASSISTANT PRODUCT GUIDE
+Product: Knowledge Assistant | Release: 2.0
+
+Purpose
+The product lets authenticated employees find and ask questions about private enterprise documents. Administrators can upload PDF, DOCX, and TXT files. The service extracts and cleans text, preserves metadata, creates overlapping chunks, generates embeddings, and stores the representations for retrieval.
+
+Search and question answering
+Natural Search returns relevant passages with document names and relevance scores. Ask Assistant retrieves the five strongest passages and instructs the language model to answer only from that context. Answers include source document references and a confidence label. When evidence is insufficient, the service states that it could not find enough information in the uploaded documents.
+
+Operating limits
+Each upload is limited to 10 MB. The baseline deployment supports at least 500 documents and targets a response time below ten seconds. Administrators may reprocess or delete documents; employees have read, search, and question-answer access.

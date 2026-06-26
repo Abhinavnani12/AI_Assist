@@ -1,0 +1,11 @@
+ENTERPRISE SEARCH RESEARCH REPORT
+Study period: January-March 2026 | Sample: 120 employees
+
+Method
+Participants completed twelve representative knowledge tasks using keyword search and the RAG assistant. Reviewers checked whether each answer was supported by an approved source passage and recorded task time, answer correctness, and user confidence.
+
+Key findings
+The RAG assistant reduced median task completion time from 11.4 minutes to 3.2 minutes, a 72 percent improvement. Grounded-answer correctness was 91 percent for policy and procedure questions. Citation visibility improved reviewer confidence, with 84 percent of participants preferring an answer with source previews. Most failures occurred when scanned PDFs lacked machine-readable text or when a question used terminology absent from the source.
+
+Recommendations
+Add optical character recognition for scanned documents, introduce retrieval reranking, expand the evaluation set by department, and require human review for legal or financial decisions. Continue monitoring latency, unsupported-answer rate, and citation correctness.

@@ -1,0 +1,11 @@
+NEW-HIRE ONBOARDING STANDARD OPERATING PROCEDURE
+Owner: People Operations | Version: 3.1
+
+Before day one
+The hiring manager submits the onboarding request at least five business days before the start date. People Operations verifies the signed contract and identity records. IT creates the corporate account, assigns least-privilege access from the approved role profile, prepares a managed laptop, and enables multi-factor authentication. The manager assigns a peer buddy and publishes a 30-day plan.
+
+Day one
+People Operations completes orientation and policy acknowledgement. IT verifies device encryption, endpoint protection, password-manager enrollment, and multi-factor authentication. The employee completes security and privacy training before receiving production-system access. The manager explains team objectives, working norms, and escalation paths.
+
+First 30 days
+The employee completes role training and meets key stakeholders. The manager holds weekly check-ins and confirms access remains appropriate after two weeks. At day 30, the employee and manager record progress, training completion, and any access changes in the onboarding checklist.

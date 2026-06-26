@@ -1,0 +1,11 @@
+ENTERPRISE KNOWLEDGE ASSISTANT TECHNICAL ARCHITECTURE
+Owner: Enterprise Architecture | Revision: 2.0
+
+Components
+The React single-page application communicates with an Express REST API. JSON Web Tokens protect private routes and role checks protect administrative operations. Multer accepts validated PDF, DOCX, and TXT uploads into a non-public directory. Parser, chunking, embedding, retrieval, and answer-generation services form the RAG pipeline. MySQL 8 stores users, document metadata, full extracted content, JSON embeddings, chunks, and evaluation history.
+
+Data flow
+After upload, the API creates a pending document record. The processor extracts and cleans text, saves the raw content and SHA-256 content hash, splits it into overlapping chunks, generates one embedding per chunk, and marks the document complete. A question is embedded, compared with stored chunk vectors using cosine similarity, and sent to the answer generator with only the strongest evidence. The response, sources, confidence, fallback flag, and latency are written to chat history.
+
+Design decisions
+Files are never exposed through a public static route. MySQL connection pooling supports concurrent requests. Parameterized SQL reduces injection risk. JSON vectors keep the assignment deployable on standard MySQL 8; a dedicated vector engine is recommended when the corpus grows substantially beyond the baseline.
